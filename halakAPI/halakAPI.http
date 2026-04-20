@@ -1,0 +1,6 @@
+@halakAPI_HostAddress = http://localhost:5113
+
+GET {{halakAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
